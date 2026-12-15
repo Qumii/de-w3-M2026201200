@@ -25,8 +25,6 @@ Skript `week3_M2026201200.duckdb` bazasını yaradır və cədvəl saylarını �
 ## Fayl strukturu
 - `schema.sql` — DDL və məhdudiyyətlər
 - `load_w3.py` — CSV yüklənməsi, SCD2, gəlir hesablanması və lokal injection nümayişi
-- `queries/` — tapşırığın SQL sorğuları
-- `data/` — tələbə ID-sinə uyğun dörd CSV
 - `REPORT.md` — hesabat
 - `DECISIONS.md` — dizayn qərarları
 - `AI_USAGE.md` — AI istifadəsinin açıqlanması
